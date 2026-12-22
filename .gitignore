@@ -1,0 +1,15 @@
+# Служебные папки и кеш Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Виртуальные окружения и временные файлы Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Системные файлы (Windows / macOS)
+Thumbs.db
+Desktop.ini
+.DS_Store
