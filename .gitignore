@@ -13,3 +13,8 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Логи и локальная конфигурация Streamlit
+st_log.txt
+*.log
+.streamlit/
