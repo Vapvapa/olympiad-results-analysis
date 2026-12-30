@@ -447,9 +447,6 @@ st.sidebar.header("Фильтры дашборда")
 regions = ["Все регионы"] + sorted(df['region'].dropna().unique().tolist())
 selected_region = st.sidebar.selectbox("Регион:", regions)
 
-stages = ["Все ступени"] + sorted(df['school_stage'].dropna().unique().tolist())
-selected_stage = st.sidebar.selectbox("Ступень обучения:", stages)
-
 grades = sorted(df['grade'].unique().tolist())
 selected_grades = st.sidebar.multiselect("Классы:", grades, default=grades)
 
@@ -460,8 +457,6 @@ selected_devices = st.sidebar.multiselect("Устройства:", devices, defa
 filtered_df = df[df['grade'].isin(selected_grades) & df['device_type'].isin(selected_devices)]
 if selected_region != "Все регионы":
     filtered_df = filtered_df[filtered_df['region'] == selected_region]
-if selected_stage != "Все ступени":
-    filtered_df = filtered_df[filtered_df['school_stage'] == selected_stage]
 
 if filtered_df.empty:
     st.warning("По выбранным фильтрам нет данных. Измените параметры на боковой панели.")
